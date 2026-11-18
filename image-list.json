@@ -1,0 +1,62 @@
+{
+ "total": 6,
+ "page_nature": "這一頁的性質：介紹一位「會說故事的唱片製作人」，給想找他合作、上課、邀講的人看，希望讓人感覺溫暖、真誠、有手作的創作溫度。",
+ "style": "所以畫風選：暖色水彩＋鉛筆線稿、像畫在簡譜手稿紙上的插畫，因為阿樂老師的世界是手寫的歌、錄音室的暖燈和一條條音軌；水彩的暈染對應他講故事的溫度，鉛筆線對應寫譜的手。",
+ "colors": "主色：奶油紙 #FFF8EA、琥珀金 #F2A516、胡桃木棕 #2E2219；點綴色：錄音紅 #E0483A（只用一小點，像錄音中的燈）。",
+ "images": [
+  {
+   "id": "IMG-001",
+   "section": "生活事蹟・十八歲走進幕後",
+   "type": "概念",
+   "ratio": "4:3",
+   "reference_photo": "無",
+   "prompt_en": "Warm watercolor-and-pencil illustration in the style of a songwriter's manuscript notebook: an eighteen-year-old Taiwanese young man with short black hair and round glasses sits in a tiny bedroom home studio at night, wearing over-ear headphones, one hand on a small MIDI keyboard and the other holding a pencil above a page of Chinese numbered musical notation (jianpu), a desk lamp casting a honey-amber glow, an acoustic guitar leaning on the wall, cassette tapes and a small mixer on the desk; palette of cream paper, amber gold, walnut brown and a single small red recording light; soft grain texture, hopeful and intimate mood, no text, no letters, no logos.",
+   "note_zh": "十八歲的少年在小房間裡，第一次戴上耳機錄下自己的歌。"
+  },
+  {
+   "id": "IMG-002",
+   "section": "生活事蹟・高中帶隊兒童夏令營",
+   "type": "概念",
+   "ratio": "4:3",
+   "reference_photo": "無",
+   "prompt_en": "Warm watercolor-and-pencil illustration in the style of a songwriter's manuscript notebook: a Taiwanese high-school boy with glasses sits on the grass in a temple courtyard in central Taiwan, playing an acoustic guitar for a circle of smiling children at a summer camp, paper lanterns and a tree giving soft shade, afternoon golden light; palette of cream paper, amber gold, walnut brown, soft leaf green with one small red accent; gentle pencil linework, joyful and kind mood, faces simple and friendly, no text, no letters, no logos.",
+   "note_zh": "高中時期帶領兒童夏令營，抱著吉他和孩子們圍成一圈唱歌。"
+  },
+  {
+   "id": "IMG-003",
+   "section": "專長・AI 人聲（AI Vocal）",
+   "type": "概念",
+   "ratio": "4:3",
+   "reference_photo": "無",
+   "prompt_en": "Warm watercolor-and-pencil illustration in the style of a songwriter's manuscript notebook: a vintage studio condenser microphone on a stand in a cozy recording booth, the singer's voice drawn as flowing amber-gold waveform ribbons that travel into a laptop screen where they become a glowing grid of small sound particles, suggesting an AI voice model being trained; a pop filter, headphones on a hook, a single red recording light; palette of cream paper, amber gold, walnut brown, red accent; curious, optimistic and human mood, no text, no letters, no numbers, no logos.",
+   "note_zh": "一支錄音麥克風前，人聲波形化成金色光線，接到電腦上的聲音模型。"
+  },
+  {
+   "id": "IMG-004",
+   "section": "專長・互動 MV 與發明專利",
+   "type": "概念",
+   "ratio": "4:3",
+   "reference_photo": "無",
+   "prompt_en": "Warm watercolor-and-pencil illustration in the style of a songwriter's manuscript notebook: a hand holding a smartphone that plays a music video, from the screen three small illustrated story paths branch out like music staves on a page (a rainy street, a café window, a train platform), the user's fingertip choosing one of the paths; tiny musical notes and pencil arrows connect the scenes; palette of cream paper, amber gold, walnut brown with one red accent; playful and inventive mood, no text, no letters, no logos.",
+   "note_zh": "手機上的 MV 分岔成三條劇情線，觀眾用手指選擇故事走向。"
+  },
+  {
+   "id": "IMG-005",
+   "section": "生活事蹟・2015 創立可澄音樂文創",
+   "type": "概念",
+   "ratio": "4:3",
+   "reference_photo": "無",
+   "prompt_en": "Warm watercolor-and-pencil illustration in the style of a songwriter's manuscript notebook: a modest two-story house on a quiet rural lane in Changhua, Taiwan, at dusk, rice fields and a few betel palms around it, the ground-floor window glowing amber where a small recording studio is visible inside with a mixing desk and speaker monitors, a red recording light shining in the window, sound waves drifting out into the evening sky like musical staves; palette of cream paper, amber gold, walnut brown, soft dusk blue, red accent; hopeful beginning mood, no text, no letters, no signage, no logos.",
+   "note_zh": "彰化鄉間的一棟小樓亮起錄音室的燈，一家音樂公司從這裡出發。"
+  },
+  {
+   "id": "IMG-006",
+   "section": "聯絡與連結・背景插畫",
+   "type": "概念",
+   "ratio": "16:9",
+   "reference_photo": "無",
+   "prompt_en": "Warm watercolor-and-pencil illustration in the style of a songwriter's manuscript notebook: a quiet corner of a recording studio late at night, an acoustic guitar on a stand, studio headphones resting on a stack of handwritten Chinese numbered-notation sheets, a mug of tea, a pair of speaker monitors and a warm pendant lamp glowing amber, a small red recording light, lots of calm empty space on the left side; palette of cream paper, amber gold, walnut brown, red accent; inviting, warm, ready-for-the-next-song mood, no text, no letters, no logos.",
+   "note_zh": "深夜錄音室一角：吉他、耳機、手寫簡譜和一盞暖燈，等著下一首歌。"
+  }
+ ]
+}
